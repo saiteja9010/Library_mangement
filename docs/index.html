@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Library Management System</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f8fb;
+      --panel: #ffffff;
+      --ink: #1f2937;
+      --muted: #5f6b7a;
+      --line: #d8dee8;
+      --accent: #246bfe;
+      --accent-dark: #174fc2;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    header {
+      background: #172033;
+      color: #ffffff;
+      padding: 56px 20px 48px;
+    }
+
+    .wrap {
+      width: min(980px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      line-height: 1.05;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+    }
+
+    header p {
+      max-width: 720px;
+      color: #d7deea;
+      font-size: 1.08rem;
+    }
+
+    main {
+      padding: 32px 0 56px;
+    }
+
+    section {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child {
+      border-bottom: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      min-height: 132px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    a.button.secondary {
+      background: #ffffff;
+      color: var(--accent-dark);
+      border: 1px solid var(--line);
+    }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: #eef2f7;
+      color: #263245;
+    }
+
+    pre {
+      overflow-x: auto;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #111827;
+      color: #f8fafc;
+    }
+
+    pre code {
+      padding: 0;
+      background: transparent;
+      color: inherit;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Library Management System</h1>
+      <p>A JavaFX desktop application for managing books, borrowers, staff users, loans, hold requests, returns, and library fines.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/saiteja9010/Library_mangement">View Source</a>
+        <a class="button secondary" href="https://github.com/saiteja9010/Library_mangement/archive/refs/heads/main.zip">Download ZIP</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Project Overview</h2>
+      <p>This project is built with Java and JavaFX. It is intended to run as a desktop program, so GitHub Pages can host this project page but cannot run the JavaFX application in the browser.</p>
+    </section>
+
+    <section>
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Book Management</strong>
+          <p>Add, view, update, and organize library books.</p>
+        </div>
+        <div class="card">
+          <strong>Borrower Records</strong>
+          <p>Maintain borrower information and account activity.</p>
+        </div>
+        <div class="card">
+          <strong>Loans and Returns</strong>
+          <p>Track issued books, return deadlines, and fines.</p>
+        </div>
+        <div class="card">
+          <strong>Hold Requests</strong>
+          <p>Manage book requests and request expiry rules.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Run Locally</h2>
+      <p>Open the project in IntelliJ IDEA with JavaFX configured, then run <code>LMS.MainApp</code>.</p>
+      <pre><code>git clone https://github.com/saiteja9010/Library_mangement.git
+cd Library_mangement</code></pre>
+    </section>
+  </main>
+</body>
+</html>
